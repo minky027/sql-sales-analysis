@@ -63,3 +63,9 @@ I learned how to:
 ## 🚀 Conclusion
 
 This project demonstrates how SQL can be used not just to retrieve data, but to generate insights that support decision-making. It reflects a practical approach to data analysis, focusing on understanding the story behind the data rather than just writing code.
+
+## 📊 Additional Insights
+
+- New York City is the most profitable city, generating nearly double the profit of the second-ranked city.
+- Profit is concentrated in a few major cities, indicating potential dependence on key markets.
+- Some sub-categories such as Tables consistently generate losses, suggesting pricing or cost issues.
