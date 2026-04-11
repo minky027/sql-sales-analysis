@@ -70,3 +70,7 @@ This project demonstrates how SQL can be used not just to retrieve data, but to 
 - Profit is concentrated in a few major cities, indicating potential dependence on key markets.
 - Some sub-categories such as Tables consistently generate losses, suggesting pricing or cost issues.
 - There is a significant gap between the top-performing city (New York City) and the second-ranked city, indicating a strong concentration of profit in a single location.
+
+## 🗂️ Data Source
+
+The dataset used in this project is the Sample Superstore dataset, commonly used for sales and business analysis practice. The data was imported and analyzed using MySQL Workbench.
