@@ -69,3 +69,4 @@ This project demonstrates how SQL can be used not just to retrieve data, but to 
 - New York City is the most profitable city, generating nearly double the profit of the second-ranked city.
 - Profit is concentrated in a few major cities, indicating potential dependence on key markets.
 - Some sub-categories such as Tables consistently generate losses, suggesting pricing or cost issues.
+- There is a significant gap between the top-performing city (New York City) and the second-ranked city, indicating a strong concentration of profit in a single location.
