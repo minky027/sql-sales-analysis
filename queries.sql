@@ -1,7 +1,8 @@
 -- =========================================
 -- SALES DATA ANALYSIS PROJECT
--- ========================================= 
-
+-- Author: Mohatli Mpho Minky
+-- Tool: MySQL Workbench (SQL)
+-- =========================================
 
 -- 0. Select database
 -- Purpose: Ensure I am working inside the correct database
@@ -51,3 +52,23 @@ FROM samplesuperstore
 GROUP BY `Sub-Category`
 HAVING total_profit < 0
 ORDER BY total_profit ASC;
+
+
+-- 7. Top 5 profitables Cities
+-- Purpose: Indetify cities that generate the highest profit
+-- Logic: Group By City, Sum Profit, rank from highest to lowers and limit to 5
+SELECT City, SUM(Profit) AS total_profit
+FROM samplesuperstore 
+GROUP BY City 
+ORDER BY total_profit DESC 
+LIMIT 5;
+
+
+-- 8. Top 5 Profitable Sub-Categories
+-- Purpose: Identify which product sub-categories generate the most profit
+-- Logic: Group by Sub-Category, Sum profit, rank from highest to lowest, limit to top 5
+SELECT `Sub-Category`, SUM(Profit) AS total_profit 
+FROM samplesuperstore 
+GROUP BY `Sub-Category` 
+ORDER BY total_profit DESC 
+LIMIT 5;
