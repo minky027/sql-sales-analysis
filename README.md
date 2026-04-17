@@ -6,8 +6,9 @@ This project focuses on analyzing sales data using SQL to better understand how 
 ---
 
 ## 🛠 Tools Used
-- MySQL
+- MySQL (Data Analysis)
 - SQL
+- Power BI (Data Visualization)
 
 ---
 
@@ -18,6 +19,13 @@ The dataset contains sales transactions with key fields such as:
 - Region
 - Category
 - Sub-Category
+
+---
+
+## 🧹 Data Cleaning
+The dataset had formatting issues where numeric values (Profit) were treated as text due to decimal separators.
+
+This was resolved in Power BI by replacing "." with "," and converting the column to a numeric data type.
 
 ---
 
@@ -64,12 +72,16 @@ I learned how to:
 
 This project demonstrates how SQL can be used not just to retrieve data, but to generate insights that support decision-making. It reflects a practical approach to data analysis, focusing on understanding the story behind the data rather than just writing code.
 
+---
+
 ## 📊 Additional Insights
 
 - New York City is the most profitable city, generating nearly double the profit of the second-ranked city.
 - Profit is concentrated in a few major cities, indicating potential dependence on key markets.
 - Some sub-categories such as Tables consistently generate losses, suggesting pricing or cost issues.
 - There is a significant gap between the top-performing city (New York City) and the second-ranked city, indicating a strong concentration of profit in a single location.
+
+---
 
 ## 🗂️ Data Source
 
